@@ -29,6 +29,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
+  "bandit>=1.7,<2",
   "build>=1.2,<2",
   "pip-audit>=2.7,<3",
   "mypy>=1.11,<2",

@@ -34,6 +34,9 @@ jobs:
       - name: Dependency audit
         run: pip-audit -r requirements-audit.txt
 
+      - name: Static security scan
+        run: bandit -r src -ll
+
       - name: Test with coverage
         run: pytest -q --cov=changeproof --cov-report=term-missing --cov-fail-under=80
 
