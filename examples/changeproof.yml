@@ -1,0 +1,35 @@
+version: 1
+fallback_checks: [tests, lint]
+checks:
+  - id: tests
+    title: Unit and integration tests
+    command: [python, -m, pytest, -q]
+    triggers: [source, tests, dependency, configuration, packaging]
+    timeout_seconds: 300
+    max_output_bytes: 1000000
+    critical: true
+    fallback: true
+  - id: lint
+    title: Ruff lint
+    command: [ruff, check, .]
+    triggers: [source, tests, configuration]
+    timeout_seconds: 120
+    max_output_bytes: 1000000
+    critical: true
+    fallback: true
+  - id: typecheck
+    title: Mypy type check
+    command: [mypy, src]
+    triggers: [source, tests, dependency]
+    timeout_seconds: 180
+    max_output_bytes: 1000000
+    critical: false
+    fallback: false
+  - id: docs
+    title: Documentation validation
+    command: [python, scripts/check_docs.py]
+    triggers: [docs]
+    timeout_seconds: 60
+    max_output_bytes: 500000
+    critical: false
+    fallback: false

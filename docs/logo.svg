@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">ChangeProof logo</title>
+  <desc id="desc">A check mark crossing a git change path inside a dark blue shield.</desc>
+  <rect width="512" height="512" rx="112" fill="#0b1220"/>
+  <path d="M256 66 394 116v112c0 103-57 167-138 218-81-51-138-115-138-218V116z" fill="#12213a" stroke="#43d9ad" stroke-width="18"/>
+  <path d="M154 257h72l30-45 35 88 32-50h35" fill="none" stroke="#f6c85f" stroke-linecap="round" stroke-linejoin="round" stroke-width="20"/>
+  <path d="m169 300 48 45 126-130" fill="none" stroke="#43d9ad" stroke-linecap="round" stroke-linejoin="round" stroke-width="24"/>
+</svg>
