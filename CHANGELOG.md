@@ -4,6 +4,12 @@ All notable changes to ChangeProof are documented here.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and releases follow semantic versioning while the project is below 1.0.
 
+## [0.1.2] - 2026-08-27
+
+### Changed
+
+- Synchronized the package version metadata with the latest release line.
+
 ## [0.1.1] - 2026-08-27
 
 ### Changed

@@ -13,7 +13,7 @@ This document records the checks performed for the v0.1.x line. It reports obser
 | Tests | Pass | 14 tests passed. |
 | Coverage | Pass | 82.98% total coverage; CI enforces a minimum of 80%. |
 | Documentation smoke checks | Pass | `python scripts/check_docs.py` passed. |
-| Distribution build | Pass | `python -m build` produced sdist and wheel for version 0.1.0. |
+| Distribution build | Pass | `python -m build` produced sdist and wheel for version 0.1.2. |
 | Clean wheel install | Pass | A fresh virtual environment installed the wheel and executed `changeproof --help` and `changeproof init-policy`. |
 | Live evidence run | Pass | The repository's own staged `Makefile` change selected lint/tests; both exited 0 and the generated manifest was verified with 7 hashed artifacts. |
 | Docker build | Pass in GitHub Actions | The local sandbox did not provide a Docker executable; the `container` job built the image successfully in GitHub Actions. |
