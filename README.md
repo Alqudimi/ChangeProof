@@ -122,10 +122,10 @@ A successful execution writes a directory such as:
 The repository includes a GitHub Actions example in [`.github/workflows/ci.yml`](.github/workflows/ci.yml). A consumer repository can use the same pattern:
 
 ```yaml
-- uses: actions/checkout@v4
+- uses: actions/checkout@v5
   with:
     fetch-depth: 0
-- uses: actions/setup-python@v5
+- uses: actions/setup-python@v6
   with:
     python-version: "3.12"
 - run: python -m pip install changeproof
