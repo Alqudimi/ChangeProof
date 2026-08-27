@@ -20,7 +20,7 @@ This document records the checks performed for the v0.1.x line. It reports obser
 
 ## GitHub verification
 
-The public repository is [Alqudimi/ChangeProof](https://github.com/Alqudimi/ChangeProof). The default branch is `main`. The final observed CI run completed successfully for both `quality` and `container`: [run 33118488256](https://github.com/Alqudimi/ChangeProof/actions/runs/33118488256). The latest published release is [v0.1.1](https://github.com/Alqudimi/ChangeProof/releases/tag/v0.1.1).
+The public repository is [Alqudimi/ChangeProof](https://github.com/Alqudimi/ChangeProof). The default branch is `main`. The final observed CI run completed successfully for both `quality` and `container`: [run 33118488256](https://github.com/Alqudimi/ChangeProof/actions/runs/33118488256). The latest published release is [v0.1.2](https://github.com/Alqudimi/ChangeProof/releases/tag/v0.1.2). The `main` branch also contains a subsequent README-only consistency fix that passed CI.
 
 ## Known boundaries
 
