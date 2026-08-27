@@ -4,6 +4,12 @@ All notable changes to ChangeProof are documented here.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and releases follow semantic versioning while the project is below 1.0.
 
+## [0.1.1] - 2026-08-27
+
+### Changed
+
+- Updated GitHub Actions references to the current Node.js-compatible major versions.
+
 ## [0.1.0] - 2026-08-27
 
 ### Added
